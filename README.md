@@ -56,11 +56,11 @@ Cloud-based deployment
 
 This Inventory Management System demonstrates how Java and JavaFX can be used to build a practical, user-friendly, and efficient business application. It reduces manual effort, minimizes errors, and improves overall productivity.
 
+<img width="1088" height="692" alt="Screenshot 2025-12-30 211159" src="https://github.com/user-attachments/assets/e4252f4a-b769-43b5-a208-26dbafa944cb" />
+<img width="1090" height="691" alt="Screenshot 2025-12-30 211307" src="https://github.com/user-attachments/assets/3d24c9ff-1711-4ac4-9c80-df9e1005df95" />
+<img width="1092" height="692" alt="Screenshot 2025-12-30 211335" src="https://github.com/user-attachments/assets/765ddcee-a4b9-4ba0-b558-964e30944521" />
+<img width="1091" height="690" alt="Screenshot 2025-12-30 211346" src="https://github.com/user-attachments/assets/7b29171f-528c-4996-94a8-e16c87d8e44b" />
+
 **Demo:**
 
 https://github.com/user-attachments/assets/1a9a88ac-5477-4fa6-b9ba-23bb4bdd1815
-<img width="1091" height="690" alt="Screenshot 2025-12-30 211346" src="https://github.com/user-attachments/assets/f9184f37-36d1-45f2-951c-132686bb06f0" />
-<img width="1092" height="692" alt="Screenshot 2025-12-30 211335" src="https://github.com/user-attachments/assets/35e4854c-a228-44fc-8ad1-d44b3584aa59" />
-<img width="1090" height="691" alt="Screenshot 2025-12-30 211307" src="https://github.com/user-attachments/assets/cbfd5d7c-feac-4759-8d88-2e6de7bc30d7" />
-<img width="1088" height="692" alt="Screenshot 2025-12-30 211159" src="https://github.com/user-attachments/assets/eb3ad860-d3fb-4283-bfe6-db0107e408ee" />
-
